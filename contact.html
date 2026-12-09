@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contacter Anes — Étudiant en Bachelor IA & Informatique à l'ECE.">
+    <title>Contact | Portfolio d'Anes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-switch" class="vh-input" aria-label="Activer le mode sombre">
+
+    <div class="page-shell">
+        <div class="bg-grid" aria-hidden="true"></div>
+
+        <header class="site-header">
+            <div class="nav-container">
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">A</span>
+                    <span>Anes</span>
+                    <span class="brand-dot" title="Étudiant ECE — Disponible"></span>
+                </a>
+
+                <input type="checkbox" id="menu-switch" class="vh-input" aria-label="Ouvrir le menu mobile">
+
+                <nav class="main-nav" aria-label="Navigation principale">
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="projet.html">Projets</a></li>
+                        <li><a class="actif" href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="nav-actions">
+                    <label for="theme-switch" class="icon-btn" title="Changer de thème (Clair / Sombre)">
+                        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </label>
+                    <label for="menu-switch" class="icon-btn menu-toggle" title="Menu">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <line x1="4" y1="6" x2="20" y2="6"></line>
+                            <line x1="4" y1="12" x2="20" y2="12"></line>
+                            <line x1="4" y1="18" x2="20" y2="18"></line>
+                        </svg>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="card page-hero">
+                <div>
+                    <span class="eyebrow">Restons en contact</span>
+                    <h1>Écris-moi</h1>
+                    <p>Une question sur mon parcours à l'ECE, une idée de projet étudiant ou un échange autour du développement web et de l'IA ? Remplis le formulaire ci-dessous.</p>
+                </div>
+                <a class="btn btn-secondary" href="projet.html">Voir mes projets</a>
+            </section>
+
+            <section class="contact-grid">
+                <!-- Colonne Informations + FAQ Accordéon natif HTML5 -->
+                <div class="card">
+                    <h2>Informations rapides</h2>
+                    <p class="section-subtitle">Coordonnées et questions fréquentes.</p>
+
+                    <div class="contact-info-list">
+                        <div class="info-box">
+                            <div>
+                                <strong>Formation</strong>
+                                <span>Bachelor IA en informatique — ECE (1ère année)</span>
+                            </div>
+                            <span class="tag tag-accent">ECE</span>
+                        </div>
+
+                        <div class="info-box">
+                            <div>
+                                <strong>Disponibilité</strong>
+                                <span>Projets étudiants, entraide tech &amp; découvertes</span>
+                            </div>
+                            <span class="tag">Ouvert</span>
+                        </div>
+
+                        <div class="info-box">
+                            <div>
+                                <strong>Email direct</strong>
+                                <span>anes.portfolio@exemple.fr</span>
+                            </div>
+                            <a class="btn btn-secondary btn-sm" href="mailto:anes.portfolio@exemple.fr">Écrire</a>
+                        </div>
+                    </div>
+
+                    <h3>Questions fréquentes</h3>
+                    <div class="faq-list">
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                <span>Quels types de projets m'intéressent ?</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>Les sites web modernes, les mini-applications Python et les projets d'initiation à l'intelligence artificielle.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                <span>Quel est mon parcours actuel ?</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>Je suis étudiant en première année de Bachelor (grade licence) IA en informatique à l'ECE.</p>
+                            </div>
+                        </details>
+
+                        <details class="faq-item">
+                            <summary class="faq-question">
+                                <span>En combien de temps je réponds ?</span>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </summary>
+                            <div class="faq-answer">
+                                <p>En général sous 24 à 48 heures en dehors des périodes d'examens.</p>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Colonne Formulaire -->
+                <div class="card">
+                    <h2>Envoyer un message</h2>
+                    <p class="section-subtitle" style="margin-bottom: 1.5rem;">Tous les champs marqués * sont requis.</p>
+
+                    <form action="" method="post">
+                        <div class="form-row">
+                            <div class="form-field">
+                                <label for="name">Nom *</label>
+                                <input type="text" id="name" name="name" placeholder="Ton nom" minlength="2" required>
+                            </div>
+
+                            <div class="form-field">
+                                <label for="prenom">Prénom *</label>
+                                <input type="text" id="prenom" name="prenom" placeholder="Ton prénom" minlength="2" required>
+                            </div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" placeholder="exemple@domaine.com" required>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="subject">Sujet</label>
+                            <select id="subject" name="subject">
+                                <option value="Collaboration projet">Collaboration sur un projet</option>
+                                <option value="Question parcours ECE">Question sur mon parcours à l'ECE</option>
+                                <option value="Opportunité">Opportunité ou échange tech</option>
+                                <option value="Autre">Autre message</option>
+                            </select>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" minlength="10" maxlength="500" placeholder="Écris ton message ici (10 caractères minimum)..." required></textarea>
+                            <span class="field-hint">Maximum 500 caractères.</span>
+                        </div>
+
+                        <div class="btn-group">
+                            <button class="btn btn-primary" type="submit">
+                                Envoyer
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+                            </button>
+                            <button class="btn btn-secondary" type="reset">Effacer</button>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <span>© 2026 Anes — Portfolio Bachelor IA (ECE)</span>
+                <div class="footer-links">
+                    <a href="index.html">Accueil</a>
+                    <a href="projet.html">Projets</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

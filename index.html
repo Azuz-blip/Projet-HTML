@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio d'Anes — Étudiant en 1ère année de Bachelor IA & Informatique à l'ECE.">
+    <title>Accueil | Portfolio d'Anes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <input type="checkbox" id="theme-switch" class="vh-input" aria-label="Activer le mode sombre">
+
+    <div class="page-shell">
+        <div class="bg-grid" aria-hidden="true"></div>
+
+        <header class="site-header">
+            <div class="nav-container">
+                <a class="brand" href="index.html">
+                    <span class="brand-mark">A</span>
+                    <span>Anes</span>
+                    <span class="brand-dot" title="Étudiant ECE — Disponible"></span>
+                </a>
+
+                <input type="checkbox" id="menu-switch" class="vh-input" aria-label="Ouvrir le menu mobile">
+
+                <nav class="main-nav" aria-label="Navigation principale">
+                    <ul>
+                        <li><a class="actif" href="index.html">Accueil</a></li>
+                        <li><a href="projet.html">Projets</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+
+                <div class="nav-actions">
+                    <label for="theme-switch" class="icon-btn" title="Changer de thème (Clair / Sombre)">
+                        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"></circle>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                        </svg>
+                        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </label>
+                    <label for="menu-switch" class="icon-btn menu-toggle" title="Menu">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <line x1="4" y1="6" x2="20" y2="6"></line>
+                            <line x1="4" y1="12" x2="20" y2="12"></line>
+                            <line x1="4" y1="18" x2="20" y2="18"></line>
+                        </svg>
+                    </label>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Hero / Présentation -->
+            <section class="card hero-card">
+                <div>
+                    <span class="eyebrow">Bachelor IA &amp; Informatique — ECE</span>
+                    <h1 class="hero-title">Bonjour, je suis <span class="gradient-text">Anes</span></h1>
+
+                    <div class="role-ticker-wrap">
+                        <span>&gt;</span>
+                        <div class="role-ticker">
+                            <div class="role-ticker-track">
+                                <span>Étudiant en 1ère année à l'ECE</span>
+                                <span>Passionné par l'IA et le Web</span>
+                                <span>Créateur d'interfaces claires</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="hero-bio">
+                        Je suis en première année de Bachelor (grade licence) Intelligence Artificielle en informatique à l'ECE.
+                        J'aime concevoir des interfaces web modernes et explorer les fondamentaux du code et de l'IA à travers des projets concrets.
+                    </p>
+
+                    <div class="btn-group">
+                        <a class="btn btn-primary" href="projet.html">
+                            Découvrir mes projets
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        </a>
+                        <a class="btn btn-secondary" href="contact.html">Me contacter</a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">ECE</span>
+                            <span class="stat-label">Bachelor IA (1ère année)</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">3+</span>
+                            <span class="stat-label">Projets &amp; ateliers</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-value">100%</span>
+                            <span class="stat-label">Curieux &amp; motivé</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="portrait-frame">
+                        <img src="assets/Photo d'identite.jpg" alt="Portrait d'Anes, étudiant en informatique à l'ECE" width="230" height="275">
+                    </div>
+                    <div class="floating-chips">
+                        <span class="tag tag-accent">HTML5</span>
+                        <span class="tag tag-accent">CSS3</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">IA &amp; Algo</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Compétences interactives en CSS pur -->
+            <section class="card">
+                <div class="section-header">
+                    <div>
+                        <h2>Compétences</h2>
+                        <p class="section-subtitle">Clique sur une catégorie pour filtrer mon socle technique.</p>
+                    </div>
+                </div>
+
+                <div class="filter-wrapper">
+                    <input type="radio" name="skill-filter" id="sf-all" class="vh-input" checked>
+                    <input type="radio" name="skill-filter" id="sf-web" class="vh-input">
+                    <input type="radio" name="skill-filter" id="sf-ia" class="vh-input">
+                    <input type="radio" name="skill-filter" id="sf-outils" class="vh-input">
+
+                    <div class="filter-bar">
+                        <label for="sf-all" class="filter-btn">Tout</label>
+                        <label for="sf-web" class="filter-btn">Web</label>
+                        <label for="sf-ia" class="filter-btn">IA &amp; Code</label>
+                        <label for="sf-outils" class="filter-btn">Outils</label>
+                    </div>
+
+                    <div class="skills-grid">
+                        <article class="card card-interactive skill-card" data-category="web">
+                            <div class="skill-top">
+                                <span class="skill-icon">&lt;/&gt;</span>
+                                <span class="tag tag-accent">Web</span>
+                            </div>
+                            <div>
+                                <h3>HTML5 Sémantique</h3>
+                                <p>Structure propre des pages, formulaires accessibles et hiérarchie de contenu claire.</p>
+                            </div>
+                            <div class="progress-wrap">
+                                <div class="progress-meta"><span>Maîtrise</span><span>85%</span></div>
+                                <div class="progress-track"><div class="progress-fill" style="--progress: 85%;"></div></div>
+                            </div>
+                        </article>
+
+                        <article class="card card-interactive skill-card" data-category="web">
+                            <div class="skill-top">
+                                <span class="skill-icon">#css</span>
+                                <span class="tag tag-accent">Web</span>
+                            </div>
+                            <div>
+                                <h3>CSS3 &amp; Responsive</h3>
+                                <p>Mise en page Flexbox/Grid, variables CSS, thème clair/sombre et animations fluides.</p>
+                            </div>
+                            <div class="progress-wrap">
+                                <div class="progress-meta"><span>Maîtrise</span><span>80%</span></div>
+                                <div class="progress-track"><div class="progress-fill" style="--progress: 80%;"></div></div>
+                            </div>
+                        </article>
+
+                        <article class="card card-interactive skill-card" data-category="ia">
+                            <div class="skill-top">
+                                <span class="skill-icon">Py</span>
+                                <span class="tag">IA &amp; Code</span>
+                            </div>
+                            <div>
+                                <h3>Python &amp; Algorithmique</h3>
+                                <p>Bases de la logique algorithmique, structures de données et découverte de l'IA à l'ECE.</p>
+                            </div>
+                            <div class="progress-wrap">
+                                <div class="progress-meta"><span>Progression</span><span>70%</span></div>
+                                <div class="progress-track"><div class="progress-fill" style="--progress: 70%;"></div></div>
+                            </div>
+                        </article>
+
+                        <article class="card card-interactive skill-card" data-category="outils">
+                            <div class="skill-top">
+                                <span class="skill-icon">Git</span>
+                                <span class="tag">Outils</span>
+                            </div>
+                            <div>
+                                <h3>Git &amp; Environnement</h3>
+                                <p>Versionnement de code, organisation de projets web et bonnes pratiques de développement.</p>
+                            </div>
+                            <div class="progress-wrap">
+                                <div class="progress-meta"><span>Progression</span><span>60%</span></div>
+                                <div class="progress-track"><div class="progress-fill" style="--progress: 60%;"></div></div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Parcours -->
+            <section class="card">
+                <div class="section-header">
+                    <div>
+                        <h2>Mon parcours &amp; objectifs</h2>
+                        <p class="section-subtitle">Une progression étape par étape entre développement web et intelligence artificielle.</p>
+                    </div>
+                    <a class="btn btn-secondary btn-sm" href="projet.html">Voir mes réalisations</a>
+                </div>
+
+                <div class="timeline">
+                    <div class="card card-interactive timeline-step">
+                        <span class="timeline-date">Aujourd'hui — ECE</span>
+                        <h3>Bachelor IA en informatique</h3>
+                        <p>Première année (grade licence) : apprentissage des bases du développement web, de l'algorithmique et des mathématiques pour l'IA.</p>
+                    </div>
+
+                    <div class="card card-interactive timeline-step">
+                        <span class="timeline-date">Pratique</span>
+                        <h3>Projets Front-end &amp; Back-end</h3>
+                        <p>Création d'interfaces soignées et compréhension de la logique serveur pour relier design et fonctionnalités.</p>
+                    </div>
+
+                    <div class="card card-interactive timeline-step">
+                        <span class="timeline-date">Objectif</span>
+                        <h3>Applications intelligentes</h3>
+                        <p>Combiner mes compétences web et les outils d'IA pour construire des applications utiles, rapides et intuitives.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <div class="footer-inner">
+                <span>© 2026 Anes — Portfolio Bachelor IA (ECE)</span>
+                <div class="footer-links">
+                    <a href="index.html">Accueil</a>
+                    <a href="projet.html">Projets</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

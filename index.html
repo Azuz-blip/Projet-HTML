@@ -7,242 +7,264 @@
     <title>Accueil | Portfolio d'Anes</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <input type="checkbox" id="theme-switch" class="vh-input" aria-label="Activer le mode sombre">
-
-    <div class="page-shell">
-        <div class="bg-grid" aria-hidden="true"></div>
-
-        <header class="site-header">
-            <div class="nav-container">
-                <a class="brand" href="index.html">
-                    <span class="brand-mark">A</span>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg lt-navbar py-2" aria-label="Navigation principale">
+            <div class="container">
+                <a class="lt-brand" href="index.html">
+                    <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+                        <circle cx="20" cy="20" r="19" fill="#1e1b4b"/>
+                        <circle cx="20" cy="20" r="16" fill="#facc15"/>
+                        <circle cx="20" cy="20" r="12" fill="#f97316"/>
+                        <circle cx="20" cy="20" r="8" fill="#1d4ed8"/>
+                        <text x="20" y="25" text-anchor="middle" fill="#fef3c7" font-family="Bangers, cursive" font-size="14">A</text>
+                    </svg>
                     <span>Anes</span>
-                    <span class="brand-dot" title="Étudiant ECE — Disponible"></span>
                 </a>
 
-                <input type="checkbox" id="menu-switch" class="vh-input" aria-label="Ouvrir le menu mobile">
+                <button class="navbar-toggler lt-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
+                    Menu
+                </button>
 
-                <nav class="main-nav" aria-label="Navigation principale">
-                    <ul>
-                        <li><a class="actif" href="index.html">Accueil</a></li>
-                        <li><a href="projet.html">Projets</a></li>
-                        <li><a href="contact.html">Contact</a></li>
+                <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                    <ul class="navbar-nav gap-2 mt-3 mt-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link lt-nav-link active" aria-current="page" href="index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link lt-nav-link" href="projet.html">Projets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link lt-nav-link" href="contact.html">Contact</a>
+                        </li>
                     </ul>
-                </nav>
-
-                <div class="nav-actions">
-                    <label for="theme-switch" class="icon-btn" title="Changer de thème (Clair / Sombre)">
-                        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="12" cy="12" r="4"></circle>
-                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-                        </svg>
-                        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                        </svg>
-                    </label>
-                    <label for="menu-switch" class="icon-btn menu-toggle" title="Menu">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-                            <line x1="4" y1="6" x2="20" y2="6"></line>
-                            <line x1="4" y1="12" x2="20" y2="12"></line>
-                            <line x1="4" y1="18" x2="20" y2="18"></line>
-                        </svg>
-                    </label>
                 </div>
             </div>
-        </header>
+        </nav>
+    </header>
 
-        <main>
-            <!-- Hero / Présentation -->
-            <section class="card hero-card">
-                <div>
-                    <span class="eyebrow">Bachelor IA &amp; Informatique — ECE</span>
-                    <h1 class="hero-title">Bonjour, je suis <span class="gradient-text">Anes</span></h1>
+    <main class="container py-4 py-md-5 d-flex flex-column gap-4">
+        <!-- Hero / Présentation -->
+        <section class="card lt-card p-4 p-md-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                    <span class="lt-eyebrow mb-3">Bachelor IA &amp; Informatique — ECE</span>
+                    <h1 class="display-4 mb-3">Bonjour, je suis <span class="lt-highlight-name">Anes</span></h1>
 
-                    <div class="role-ticker-wrap">
-                        <span>&gt;</span>
-                        <div class="role-ticker">
-                            <div class="role-ticker-track">
-                                <span>Étudiant en 1ère année à l'ECE</span>
-                                <span>Passionné par l'IA et le Web</span>
-                                <span>Créateur d'interfaces claires</span>
-                            </div>
-                        </div>
+                    <div class="lt-role-banner mb-3">
+                        &gt; Étudiant en 1ère année à l'ECE • Passionné par l'IA et le Web
                     </div>
 
-                    <p class="hero-bio">
+                    <p class="fs-5 lt-muted mb-4">
                         Je suis en première année de Bachelor (grade licence) Intelligence Artificielle en informatique à l'ECE.
-                        J'aime concevoir des interfaces web modernes et explorer les fondamentaux du code et de l'IA à travers des projets concrets.
+                        J'aime concevoir des interfaces web structurées et explorer les fondamentaux du code et de l'IA à travers des projets concrets.
                     </p>
 
-                    <div class="btn-group">
-                        <a class="btn btn-primary" href="projet.html">
-                            Découvrir mes projets
-                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                        </a>
-                        <a class="btn btn-secondary" href="contact.html">Me contacter</a>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <a class="btn lt-btn-primary" href="projet.html">Découvrir mes projets</a>
+                        <a class="btn lt-btn-secondary" href="contact.html">Me contacter</a>
                     </div>
 
-                    <div class="hero-stats">
-                        <div class="stat-item">
-                            <span class="stat-value">ECE</span>
-                            <span class="stat-label">Bachelor IA (1ère année)</span>
+                    <div class="row g-3">
+                        <div class="col-sm-4">
+                            <div class="lt-stat-box">
+                                <div class="lt-stat-value">ECE</div>
+                                <div class="small fw-semibold lt-muted">Bachelor IA (1ère année)</div>
+                            </div>
                         </div>
-                        <div class="stat-item">
-                            <span class="stat-value">3+</span>
-                            <span class="stat-label">Projets &amp; ateliers</span>
+                        <div class="col-sm-4">
+                            <div class="lt-stat-box">
+                                <div class="lt-stat-value">3+</div>
+                                <div class="small fw-semibold lt-muted">Projets &amp; ateliers</div>
+                            </div>
                         </div>
-                        <div class="stat-item">
-                            <span class="stat-value">100%</span>
-                            <span class="stat-label">Curieux &amp; motivé</span>
+                        <div class="col-sm-4">
+                            <div class="lt-stat-box">
+                                <div class="lt-stat-value">100%</div>
+                                <div class="small fw-semibold lt-muted">Curieux &amp; motivé</div>
+                            </div>
                         </div>
                     </div>
                 </div>
 
-                <div class="hero-visual">
-                    <div class="portrait-frame">
-                        <img src="assets/Photo d'identite.jpg" alt="Portrait d'Anes, étudiant en informatique à l'ECE" width="230" height="275">
+                <div class="col-lg-5 d-flex flex-column align-items-center gap-3">
+                    <div class="lt-target-frame">
+                        <div class="lt-target-ring">
+                            <img src="assets/Photo d'identite.jpg" alt="Portrait d'Anes, étudiant en informatique à l'ECE" width="200" height="200">
+                        </div>
                     </div>
-                    <div class="floating-chips">
-                        <span class="tag tag-accent">HTML5</span>
-                        <span class="tag tag-accent">CSS3</span>
-                        <span class="tag">Python</span>
-                        <span class="tag">IA &amp; Algo</span>
+                    <div class="d-flex flex-wrap justify-content-center gap-2">
+                        <span class="lt-tag lt-tag-gold">HTML5</span>
+                        <span class="lt-tag lt-tag-gold">CSS3</span>
+                        <span class="lt-tag">Bootstrap</span>
+                        <span class="lt-tag">Python</span>
+                        <span class="lt-tag lt-tag-orange">IA &amp; Algo</span>
                     </div>
-                </div>
-            </section>
-
-            <!-- Compétences interactives en CSS pur -->
-            <section class="card">
-                <div class="section-header">
-                    <div>
-                        <h2>Compétences</h2>
-                        <p class="section-subtitle">Clique sur une catégorie pour filtrer mon socle technique.</p>
-                    </div>
-                </div>
-
-                <div class="filter-wrapper">
-                    <input type="radio" name="skill-filter" id="sf-all" class="vh-input" checked>
-                    <input type="radio" name="skill-filter" id="sf-web" class="vh-input">
-                    <input type="radio" name="skill-filter" id="sf-ia" class="vh-input">
-                    <input type="radio" name="skill-filter" id="sf-outils" class="vh-input">
-
-                    <div class="filter-bar">
-                        <label for="sf-all" class="filter-btn">Tout</label>
-                        <label for="sf-web" class="filter-btn">Web</label>
-                        <label for="sf-ia" class="filter-btn">IA &amp; Code</label>
-                        <label for="sf-outils" class="filter-btn">Outils</label>
-                    </div>
-
-                    <div class="skills-grid">
-                        <article class="card card-interactive skill-card" data-category="web">
-                            <div class="skill-top">
-                                <span class="skill-icon">&lt;/&gt;</span>
-                                <span class="tag tag-accent">Web</span>
-                            </div>
-                            <div>
-                                <h3>HTML5 Sémantique</h3>
-                                <p>Structure propre des pages, formulaires accessibles et hiérarchie de contenu claire.</p>
-                            </div>
-                            <div class="progress-wrap">
-                                <div class="progress-meta"><span>Maîtrise</span><span>85%</span></div>
-                                <div class="progress-track"><div class="progress-fill" style="--progress: 85%;"></div></div>
-                            </div>
-                        </article>
-
-                        <article class="card card-interactive skill-card" data-category="web">
-                            <div class="skill-top">
-                                <span class="skill-icon">#css</span>
-                                <span class="tag tag-accent">Web</span>
-                            </div>
-                            <div>
-                                <h3>CSS3 &amp; Responsive</h3>
-                                <p>Mise en page Flexbox/Grid, variables CSS, thème clair/sombre et animations fluides.</p>
-                            </div>
-                            <div class="progress-wrap">
-                                <div class="progress-meta"><span>Maîtrise</span><span>80%</span></div>
-                                <div class="progress-track"><div class="progress-fill" style="--progress: 80%;"></div></div>
-                            </div>
-                        </article>
-
-                        <article class="card card-interactive skill-card" data-category="ia">
-                            <div class="skill-top">
-                                <span class="skill-icon">Py</span>
-                                <span class="tag">IA &amp; Code</span>
-                            </div>
-                            <div>
-                                <h3>Python &amp; Algorithmique</h3>
-                                <p>Bases de la logique algorithmique, structures de données et découverte de l'IA à l'ECE.</p>
-                            </div>
-                            <div class="progress-wrap">
-                                <div class="progress-meta"><span>Progression</span><span>70%</span></div>
-                                <div class="progress-track"><div class="progress-fill" style="--progress: 70%;"></div></div>
-                            </div>
-                        </article>
-
-                        <article class="card card-interactive skill-card" data-category="outils">
-                            <div class="skill-top">
-                                <span class="skill-icon">Git</span>
-                                <span class="tag">Outils</span>
-                            </div>
-                            <div>
-                                <h3>Git &amp; Environnement</h3>
-                                <p>Versionnement de code, organisation de projets web et bonnes pratiques de développement.</p>
-                            </div>
-                            <div class="progress-wrap">
-                                <div class="progress-meta"><span>Progression</span><span>60%</span></div>
-                                <div class="progress-track"><div class="progress-fill" style="--progress: 60%;"></div></div>
-                            </div>
-                        </article>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Parcours -->
-            <section class="card">
-                <div class="section-header">
-                    <div>
-                        <h2>Mon parcours &amp; objectifs</h2>
-                        <p class="section-subtitle">Une progression étape par étape entre développement web et intelligence artificielle.</p>
-                    </div>
-                    <a class="btn btn-secondary btn-sm" href="projet.html">Voir mes réalisations</a>
-                </div>
-
-                <div class="timeline">
-                    <div class="card card-interactive timeline-step">
-                        <span class="timeline-date">Aujourd'hui — ECE</span>
-                        <h3>Bachelor IA en informatique</h3>
-                        <p>Première année (grade licence) : apprentissage des bases du développement web, de l'algorithmique et des mathématiques pour l'IA.</p>
-                    </div>
-
-                    <div class="card card-interactive timeline-step">
-                        <span class="timeline-date">Pratique</span>
-                        <h3>Projets Front-end &amp; Back-end</h3>
-                        <p>Création d'interfaces soignées et compréhension de la logique serveur pour relier design et fonctionnalités.</p>
-                    </div>
-
-                    <div class="card card-interactive timeline-step">
-                        <span class="timeline-date">Objectif</span>
-                        <h3>Applications intelligentes</h3>
-                        <p>Combiner mes compétences web et les outils d'IA pour construire des applications utiles, rapides et intuitives.</p>
-                    </div>
-                </div>
-            </section>
-        </main>
-
-        <footer class="site-footer">
-            <div class="footer-inner">
-                <span>© 2026 Anes — Portfolio Bachelor IA (ECE)</span>
-                <div class="footer-links">
-                    <a href="index.html">Accueil</a>
-                    <a href="projet.html">Projets</a>
-                    <a href="contact.html">Contact</a>
                 </div>
             </div>
-        </footer>
-    </div>
+        </section>
+
+        <!-- Compétences -->
+        <section class="card lt-card p-4 p-md-5">
+            <div class="mb-3">
+                <h2 class="h1 mb-1">Compétences</h2>
+                <p class="lt-muted mb-0">Clique sur une catégorie pour filtrer mon socle technique.</p>
+            </div>
+
+            <div class="filter-wrapper">
+                <input type="radio" name="skill-filter" id="sf-all" class="vh-input" checked>
+                <input type="radio" name="skill-filter" id="sf-web" class="vh-input">
+                <input type="radio" name="skill-filter" id="sf-ia" class="vh-input">
+                <input type="radio" name="skill-filter" id="sf-outils" class="vh-input">
+
+                <div class="filter-bar d-flex flex-wrap gap-2 mb-4">
+                    <label for="sf-all" class="filter-btn">Tout</label>
+                    <label for="sf-web" class="filter-btn">Web</label>
+                    <label for="sf-ia" class="filter-btn">IA &amp; Code</label>
+                    <label for="sf-outils" class="filter-btn">Outils</label>
+                </div>
+
+                <div class="row g-4 skills-grid">
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="web">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">&lt;/&gt;</span>
+                                <span class="lt-tag lt-tag-gold">Web</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">HTML5 Sémantique</h3>
+                                <p class="small lt-muted mb-0">Structure propre des pages, formulaires accessibles et hiérarchie de contenu claire.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Maîtrise</span><span>85%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Maîtrise HTML5" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="web">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">#css</span>
+                                <span class="lt-tag lt-tag-gold">Web</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">CSS3 &amp; Bootstrap</h3>
+                                <p class="small lt-muted mb-0">Grilles responsive Bootstrap, Flexbox/Grid et mise en page structurée.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Maîtrise</span><span>80%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Maîtrise CSS3" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="ia">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">Py</span>
+                                <span class="lt-tag">IA &amp; Code</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">Python &amp; Algorithmique</h3>
+                                <p class="small lt-muted mb-0">Bases de la logique algorithmique, structures de données et découverte de l'IA à l'ECE.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Progression</span><span>70%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Progression Python" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="outils">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">Git</span>
+                                <span class="lt-tag lt-tag-orange">Outils</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">Git &amp; Environnement</h3>
+                                <p class="small lt-muted mb-0">Versionnement de code, organisation de projets web et bonnes pratiques de développement.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Progression</span><span>60%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Progression Git" aria-valuenow="60" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 60%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Parcours -->
+        <section class="card lt-card p-4 p-md-5">
+            <div class="d-flex flex-wrap align-items-end justify-content-between gap-3 mb-4">
+                <div>
+                    <h2 class="h1 mb-1">Mon parcours &amp; objectifs</h2>
+                    <p class="lt-muted mb-0">Une progression étape par étape entre développement web et intelligence artificielle.</p>
+                </div>
+                <a class="btn lt-btn-secondary lt-btn-sm" href="projet.html">Voir mes réalisations</a>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="lt-timeline-card p-3 h-100">
+                        <span class="lt-timeline-date d-block mb-1">Aujourd'hui — ECE</span>
+                        <h3 class="h4 mb-2">Bachelor IA en informatique</h3>
+                        <p class="small lt-muted mb-0">Première année (grade licence) : apprentissage des bases du développement web, de l'algorithmique et des mathématiques pour l'IA.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="lt-timeline-card p-3 h-100">
+                        <span class="lt-timeline-date d-block mb-1">Pratique</span>
+                        <h3 class="h4 mb-2">Projets Front-end &amp; Back-end</h3>
+                        <p class="small lt-muted mb-0">Création d'interfaces soignées avec Bootstrap et compréhension de la logique serveur pour relier design et fonctionnalités.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="lt-timeline-card p-3 h-100">
+                        <span class="lt-timeline-date d-block mb-1">Objectif</span>
+                        <h3 class="h4 mb-2">Applications intelligentes</h3>
+                        <p class="small lt-muted mb-0">Combiner mes compétences web et les outils d'IA pour construire des applications utiles, rapides et intuitives.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="lt-footer py-4 mt-auto">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <span class="fw-semibold">© 2026 Anes — Portfolio Bachelor IA (ECE) • That's all folks!</span>
+            <div class="d-flex gap-4">
+                <a href="index.html">Accueil</a>
+                <a href="projet.html">Projets</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

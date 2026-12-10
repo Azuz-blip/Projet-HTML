@@ -7,246 +7,260 @@
     <title>Projets | Portfolio d'Anes</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Fredoka:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <input type="checkbox" id="theme-switch" class="vh-input" aria-label="Activer le mode sombre">
-
-    <div class="page-shell">
-        <div class="bg-grid" aria-hidden="true"></div>
-
-        <header class="site-header">
-            <div class="nav-container">
-                <a class="brand" href="index.html">
-                    <span class="brand-mark">A</span>
+    <header class="sticky-top">
+        <nav class="navbar navbar-expand-lg lt-navbar py-2" aria-label="Navigation principale">
+            <div class="container">
+                <a class="lt-brand" href="index.html">
+                    <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+                        <circle cx="20" cy="20" r="19" fill="#1e1b4b"/>
+                        <circle cx="20" cy="20" r="16" fill="#facc15"/>
+                        <circle cx="20" cy="20" r="12" fill="#f97316"/>
+                        <circle cx="20" cy="20" r="8" fill="#1d4ed8"/>
+                        <text x="20" y="25" text-anchor="middle" fill="#fef3c7" font-family="Bangers, cursive" font-size="14">A</text>
+                    </svg>
                     <span>Anes</span>
-                    <span class="brand-dot" title="Étudiant ECE — Disponible"></span>
                 </a>
 
-                <input type="checkbox" id="menu-switch" class="vh-input" aria-label="Ouvrir le menu mobile">
+                <button class="navbar-toggler lt-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu">
+                    Menu
+                </button>
 
-                <nav class="main-nav" aria-label="Navigation principale">
-                    <ul>
-                        <li><a href="index.html">Accueil</a></li>
-                        <li><a class="actif" href="projet.html">Projets</a></li>
-                        <li><a href="contact.html">Contact</a></li>
+                <div class="collapse navbar-collapse justify-content-end" id="mainNav">
+                    <ul class="navbar-nav gap-2 mt-3 mt-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link lt-nav-link" href="index.html">Accueil</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link lt-nav-link active" aria-current="page" href="projet.html">Projets</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link lt-nav-link" href="contact.html">Contact</a>
+                        </li>
                     </ul>
-                </nav>
-
-                <div class="nav-actions">
-                    <label for="theme-switch" class="icon-btn" title="Changer de thème (Clair / Sombre)">
-                        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <circle cx="12" cy="12" r="4"></circle>
-                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-                        </svg>
-                        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                        </svg>
-                    </label>
-                    <label for="menu-switch" class="icon-btn menu-toggle" title="Menu">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
-                            <line x1="4" y1="6" x2="20" y2="6"></line>
-                            <line x1="4" y1="12" x2="20" y2="12"></line>
-                            <line x1="4" y1="18" x2="20" y2="18"></line>
-                        </svg>
-                    </label>
                 </div>
             </div>
-        </header>
+        </nav>
+    </header>
 
-        <main>
-            <section class="card page-hero">
+    <main class="container py-4 py-md-5 d-flex flex-column gap-4">
+        <section class="card lt-card p-4 p-md-5">
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-4">
                 <div>
-                    <span class="eyebrow">Réalisations &amp; Projets</span>
-                    <h1>Mes projets</h1>
-                    <p>Découvre mes projets académiques et personnels en Front-end, Back-end et Python/IA. Filtre par catégorie ou clique sur « Voir les détails ».</p>
+                    <span class="lt-eyebrow mb-3">Réalisations &amp; Projets</span>
+                    <h1 class="display-5 mb-2">Mes projets</h1>
+                    <p class="lt-muted mb-0">Découvre mes projets académiques et personnels en Front-end, Back-end et Python/IA. Filtre par catégorie ou clique sur « Voir les détails ».</p>
                 </div>
-                <div class="btn-group">
-                    <a class="btn btn-secondary" href="index.html">Revenir à l'accueil</a>
-                    <a class="btn btn-primary" href="contact.html">Discuter d'un projet</a>
+                <div class="d-flex flex-wrap gap-2">
+                    <a class="btn lt-btn-secondary" href="index.html">Revenir à l'accueil</a>
+                    <a class="btn lt-btn-primary" href="contact.html">Discuter d'un projet</a>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <section class="card" id="projets">
-                <div class="section-header">
+        <section class="card lt-card p-4 p-md-5" id="projets">
+            <div class="mb-3">
+                <h2 class="h1 mb-1">Mes réalisations</h2>
+                <p class="lt-muted mb-0">Sélectionne une catégorie pour filtrer les projets.</p>
+            </div>
+
+            <div class="filter-wrapper">
+                <input type="radio" name="proj-filter" id="pf-all" class="vh-input" checked>
+                <input type="radio" name="proj-filter" id="pf-frontend" class="vh-input">
+                <input type="radio" name="proj-filter" id="pf-backend" class="vh-input">
+                <input type="radio" name="proj-filter" id="pf-ia" class="vh-input">
+
+                <div class="filter-bar d-flex flex-wrap gap-2 mb-4">
+                    <label for="pf-all" class="filter-btn">Tous</label>
+                    <label for="pf-frontend" class="filter-btn">Front-end</label>
+                    <label for="pf-backend" class="filter-btn">Back-end</label>
+                    <label for="pf-ia" class="filter-btn">IA &amp; Python</label>
+                </div>
+
+                <div class="row g-4 projects-grid">
+                    <div class="col-md-6 col-lg-4 project-item" data-category="frontend">
+                        <article class="card lt-subcard h-100 overflow-hidden d-flex flex-column">
+                            <div class="lt-bandeau lt-bandeau-red d-flex justify-content-between align-items-center">
+                                <span class="lt-display fs-4">#01</span>
+                                <span class="lt-tag lt-tag-gold">Terminé</span>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column gap-3">
+                                <h3 class="h3 mb-0">Projet 1 : Front-end</h3>
+                                <p class="small lt-muted mb-0 flex-grow-1">Création d'un site portfolio responsive en HTML5, CSS3 et Bootstrap 5 dans un style Looney Tunes sans effets.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="lt-tag lt-tag-gold">HTML5</span>
+                                    <span class="lt-tag lt-tag-gold">CSS3</span>
+                                    <span class="lt-tag">Bootstrap</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-2">
+                                    <span class="small fw-semibold lt-muted">Interface Web</span>
+                                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-toggle="modal" data-bs-target="#modal-projet-1">Voir les détails</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="backend">
+                        <article class="card lt-subcard h-100 overflow-hidden d-flex flex-column">
+                            <div class="lt-bandeau lt-bandeau-orange d-flex justify-content-between align-items-center">
+                                <span class="lt-display fs-4">#02</span>
+                                <span class="lt-tag lt-tag-gold">En cours</span>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column gap-3">
+                                <h3 class="h3 mb-0">Projet 2 : Back-end</h3>
+                                <p class="small lt-muted mb-0 flex-grow-1">Découverte du fonctionnement serveur, structuration de formulaires web, routes HTTP et organisation des données.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="lt-tag lt-tag-gold">HTTP</span>
+                                    <span class="lt-tag">Formulaires</span>
+                                    <span class="lt-tag">Architecture</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-2">
+                                    <span class="small fw-semibold lt-muted">Serveur &amp; Données</span>
+                                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-toggle="modal" data-bs-target="#modal-projet-2">Voir les détails</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="ia">
+                        <article class="card lt-subcard h-100 overflow-hidden d-flex flex-column">
+                            <div class="lt-bandeau lt-bandeau-sky d-flex justify-content-between align-items-center">
+                                <span class="lt-display fs-4">#03</span>
+                                <span class="lt-tag lt-tag-orange">Atelier ECE</span>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column gap-3">
+                                <h3 class="h3 mb-0">Projet 3 : Python &amp; IA</h3>
+                                <p class="small lt-muted mb-0 flex-grow-1">Mini-programmes en Python pour consolider les bases de l'algorithmique et préparer les modules d'IA à l'ECE.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="lt-tag lt-tag-gold">Python</span>
+                                    <span class="lt-tag">Algorithmique</span>
+                                    <span class="lt-tag">ECE IA</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-2">
+                                    <span class="small fw-semibold lt-muted">Bachelor IA</span>
+                                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-toggle="modal" data-bs-target="#modal-projet-3">Voir les détails</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modales Bootstrap (sans classe fade pour garder 0 effet) -->
+    <div class="modal" id="modal-projet-1" tabindex="-1" aria-labelledby="m1-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lt-modal-content">
+                <div class="modal-header lt-modal-header">
                     <div>
-                        <h2>Mes réalisations</h2>
-                        <p class="section-subtitle">Sélectionne une catégorie pour filtrer les projets.</p>
+                        <span class="lt-tag lt-tag-orange mb-1">Terminé</span>
+                        <h2 class="h3 modal-title mb-0" id="m1-title">Projet 1 : Interface Portfolio Front-end</h2>
                     </div>
+                    <button type="button" class="btn lt-close-btn" data-bs-dismiss="modal" aria-label="Fermer">X</button>
                 </div>
-
-                <div class="filter-wrapper">
-                    <input type="radio" name="proj-filter" id="pf-all" class="vh-input" checked>
-                    <input type="radio" name="proj-filter" id="pf-frontend" class="vh-input">
-                    <input type="radio" name="proj-filter" id="pf-backend" class="vh-input">
-                    <input type="radio" name="proj-filter" id="pf-ia" class="vh-input">
-
-                    <div class="filter-bar">
-                        <label for="pf-all" class="filter-btn">Tous</label>
-                        <label for="pf-frontend" class="filter-btn">Front-end</label>
-                        <label for="pf-backend" class="filter-btn">Back-end</label>
-                        <label for="pf-ia" class="filter-btn">IA &amp; Python</label>
+                <div class="modal-body p-4">
+                    <p class="lt-muted">Conception d'un portfolio multi-pages structuré avec Bootstrap 5 dans un thème Looney Tunes coloré sans blanc ni noir.</p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <span class="lt-tag lt-tag-gold">HTML5</span>
+                        <span class="lt-tag lt-tag-gold">CSS3</span>
+                        <span class="lt-tag">Bootstrap 5</span>
+                        <span class="lt-tag">Responsive</span>
                     </div>
-
-                    <div class="projects-grid">
-                        <article class="card card-interactive project-card" data-category="frontend">
-                            <div class="project-banner">
-                                <span class="project-number">#01</span>
-                                <span class="project-status">Terminé</span>
-                            </div>
-                            <div class="project-body">
-                                <h3>Projet 1 : Front-end</h3>
-                                <p>Création d'un site portfolio responsive en HTML5 et CSS3 pur avec thème clair/sombre, filtres interactifs et modales CSS.</p>
-                                <div class="project-tags">
-                                    <span class="tag tag-accent">HTML5</span>
-                                    <span class="tag tag-accent">CSS3</span>
-                                    <span class="tag">Responsive</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="section-subtitle">Interface Web</span>
-                                    <a class="btn btn-secondary btn-sm" href="#modal-projet-1">Voir les détails</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="card card-interactive project-card" data-category="backend">
-                            <div class="project-banner banner-alt">
-                                <span class="project-number">#02</span>
-                                <span class="project-status">En cours</span>
-                            </div>
-                            <div class="project-body">
-                                <h3>Projet 2 : Back-end</h3>
-                                <p>Découverte du fonctionnement serveur, structuration de formulaires web, routes HTTP et organisation des données.</p>
-                                <div class="project-tags">
-                                    <span class="tag tag-accent">HTTP</span>
-                                    <span class="tag">Formulaires</span>
-                                    <span class="tag">Architecture</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="section-subtitle">Serveur &amp; Données</span>
-                                    <a class="btn btn-secondary btn-sm" href="#modal-projet-2">Voir les détails</a>
-                                </div>
-                            </div>
-                        </article>
-
-                        <article class="card card-interactive project-card" data-category="ia">
-                            <div class="project-banner banner-ia">
-                                <span class="project-number">#03</span>
-                                <span class="project-status">Atelier ECE</span>
-                            </div>
-                            <div class="project-body">
-                                <h3>Projet 3 : Python &amp; IA</h3>
-                                <p>Mini-programmes en Python pour consolider les bases de l'algorithmique et préparer les modules d'IA à l'ECE.</p>
-                                <div class="project-tags">
-                                    <span class="tag tag-accent">Python</span>
-                                    <span class="tag">Algorithmique</span>
-                                    <span class="tag">ECE IA</span>
-                                </div>
-                                <div class="project-footer">
-                                    <span class="section-subtitle">Bachelor IA</span>
-                                    <a class="btn btn-secondary btn-sm" href="#modal-projet-3">Voir les détails</a>
-                                </div>
-                            </div>
-                        </article>
-                    </div>
+                    <h3 class="h5">Points clés</h3>
+                    <ul class="lt-muted mb-0">
+                        <li>Structure sémantique claire sur 3 pages (Accueil, Projets, Contact).</li>
+                        <li>Composants Bootstrap (Navbar, Grid, Cards, Modals, Accordion).</li>
+                        <li>Mise en page responsive adaptée aux mobiles et ordinateurs.</li>
+                    </ul>
                 </div>
-            </section>
-        </main>
-
-        <!-- Modales 100% CSS (:target) -->
-        <div class="modal-backdrop" id="modal-projet-1" role="dialog" aria-modal="true" aria-labelledby="m1-title">
-            <a href="#projets" class="modal-overlay-close" aria-label="Fermer la fenêtre"></a>
-            <div class="modal-dialog">
-                <a class="icon-btn modal-close" href="#projets" aria-label="Fermer">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-                </a>
-                <span class="eyebrow">Terminé</span>
-                <h2 id="m1-title">Projet 1 : Interface Portfolio Front-end</h2>
-                <p class="section-subtitle">Conception d'un portfolio multi-pages moderne et interactif sans aucun JavaScript.</p>
-                <div class="project-tags" style="margin: 1rem 0;">
-                    <span class="tag tag-accent">HTML5</span>
-                    <span class="tag tag-accent">CSS3</span>
-                    <span class="tag">Flexbox &amp; Grid</span>
-                    <span class="tag">Animations CSS</span>
-                </div>
-                <h3>Points clés</h3>
-                <ul class="modal-list">
-                    <li>Structure sémantique claire sur 3 pages (Accueil, Projets, Contact).</li>
-                    <li>Mode clair / sombre et filtres interactifs réalisés uniquement en CSS.</li>
-                    <li>Mise en page responsive adaptée aux mobiles et ordinateurs.</li>
-                </ul>
-                <div class="btn-group">
-                    <a class="btn btn-primary btn-sm" href="contact.html">Me poser une question</a>
-                    <a class="btn btn-secondary btn-sm" href="#projets">Fermer</a>
+                <div class="modal-footer lt-modal-footer">
+                    <a class="btn lt-btn-primary lt-btn-sm" href="contact.html">Me poser une question</a>
+                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-dismiss="modal">Fermer</button>
                 </div>
             </div>
         </div>
-
-        <div class="modal-backdrop" id="modal-projet-2" role="dialog" aria-modal="true" aria-labelledby="m2-title">
-            <a href="#projets" class="modal-overlay-close" aria-label="Fermer la fenêtre"></a>
-            <div class="modal-dialog">
-                <a class="icon-btn modal-close" href="#projets" aria-label="Fermer">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-                </a>
-                <span class="eyebrow">En cours</span>
-                <h2 id="m2-title">Projet 2 : Logique Back-end &amp; Formulaires</h2>
-                <p class="section-subtitle">Apprentissage des échanges client-serveur et du traitement structuré des données.</p>
-                <div class="project-tags" style="margin: 1rem 0;">
-                    <span class="tag tag-accent">HTTP / POST</span>
-                    <span class="tag">Validation HTML5</span>
-                    <span class="tag">JSON</span>
-                </div>
-                <h3>Points clés</h3>
-                <ul class="modal-list">
-                    <li>Formulaires accessibles avec attributs de validation natifs HTML5.</li>
-                    <li>Compréhension des requêtes GET/POST et de l'architecture web.</li>
-                    <li>Préparation à la connexion avec une base de données.</li>
-                </ul>
-                <div class="btn-group">
-                    <a class="btn btn-primary btn-sm" href="contact.html">Me poser une question</a>
-                    <a class="btn btn-secondary btn-sm" href="#projets">Fermer</a>
-                </div>
-            </div>
-        </div>
-
-        <div class="modal-backdrop" id="modal-projet-3" role="dialog" aria-modal="true" aria-labelledby="m3-title">
-            <a href="#projets" class="modal-overlay-close" aria-label="Fermer la fenêtre"></a>
-            <div class="modal-dialog">
-                <a class="icon-btn modal-close" href="#projets" aria-label="Fermer">
-                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg>
-                </a>
-                <span class="eyebrow">Atelier ECE</span>
-                <h2 id="m3-title">Projet 3 : Premiers pas en Algorithmique &amp; IA</h2>
-                <p class="section-subtitle">Exploration de scripts Python et de logique algorithmique en Bachelor IA à l'ECE.</p>
-                <div class="project-tags" style="margin: 1rem 0;">
-                    <span class="tag tag-accent">Python</span>
-                    <span class="tag">Algorithmique</span>
-                    <span class="tag">Data</span>
-                </div>
-                <h3>Points clés</h3>
-                <ul class="modal-list">
-                    <li>Résolution de problèmes algorithmiques (boucles, fonctions, tris).</li>
-                    <li>Manipulation de structures de données en Python.</li>
-                    <li>Premières bases vers le traitement de données et l'IA.</li>
-                </ul>
-                <div class="btn-group">
-                    <a class="btn btn-primary btn-sm" href="contact.html">Me poser une question</a>
-                    <a class="btn btn-secondary btn-sm" href="#projets">Fermer</a>
-                </div>
-            </div>
-        </div>
-
-        <footer class="site-footer">
-            <div class="footer-inner">
-                <span>© 2026 Anes — Portfolio Bachelor IA (ECE)</span>
-                <div class="footer-links">
-                    <a href="index.html">Accueil</a>
-                    <a href="projet.html">Projets</a>
-                    <a href="contact.html">Contact</a>
-                </div>
-            </div>
-        </footer>
     </div>
+
+    <div class="modal" id="modal-projet-2" tabindex="-1" aria-labelledby="m2-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lt-modal-content">
+                <div class="modal-header lt-modal-header">
+                    <div>
+                        <span class="lt-tag lt-tag-orange mb-1">En cours</span>
+                        <h2 class="h3 modal-title mb-0" id="m2-title">Projet 2 : Logique Back-end &amp; Formulaires</h2>
+                    </div>
+                    <button type="button" class="btn lt-close-btn" data-bs-dismiss="modal" aria-label="Fermer">X</button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="lt-muted">Apprentissage des échanges client-serveur et du traitement structuré des données.</p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <span class="lt-tag lt-tag-gold">HTTP / POST</span>
+                        <span class="lt-tag">Validation HTML5</span>
+                        <span class="lt-tag">JSON</span>
+                    </div>
+                    <h3 class="h5">Points clés</h3>
+                    <ul class="lt-muted mb-0">
+                        <li>Formulaires accessibles avec attributs de validation natifs HTML5.</li>
+                        <li>Compréhension des requêtes GET/POST et de l'architecture web.</li>
+                        <li>Préparation à la connexion avec une base de données.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer lt-modal-footer">
+                    <a class="btn lt-btn-primary lt-btn-sm" href="contact.html">Me poser une question</a>
+                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-projet-3" tabindex="-1" aria-labelledby="m3-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lt-modal-content">
+                <div class="modal-header lt-modal-header">
+                    <div>
+                        <span class="lt-tag lt-tag-orange mb-1">Atelier ECE</span>
+                        <h2 class="h3 modal-title mb-0" id="m3-title">Projet 3 : Premiers pas en Algorithmique &amp; IA</h2>
+                    </div>
+                    <button type="button" class="btn lt-close-btn" data-bs-dismiss="modal" aria-label="Fermer">X</button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="lt-muted">Exploration de scripts Python et de logique algorithmique en Bachelor IA à l'ECE.</p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <span class="lt-tag lt-tag-gold">Python</span>
+                        <span class="lt-tag">Algorithmique</span>
+                        <span class="lt-tag">Data</span>
+                    </div>
+                    <h3 class="h5">Points clés</h3>
+                    <ul class="lt-muted mb-0">
+                        <li>Résolution de problèmes algorithmiques (boucles, fonctions, tris).</li>
+                        <li>Manipulation de structures de données en Python.</li>
+                        <li>Premières bases vers le traitement de données et l'IA.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer lt-modal-footer">
+                    <a class="btn lt-btn-primary lt-btn-sm" href="contact.html">Me poser une question</a>
+                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="lt-footer py-4 mt-auto">
+        <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+            <span class="fw-semibold">© 2026 Anes — Portfolio Bachelor IA (ECE) • That's all folks!</span>
+            <div class="d-flex gap-4">
+                <a href="index.html">Accueil</a>
+                <a href="projet.html">Projets</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
 </html>

@@ -53,7 +53,7 @@
                 <div>
                     <span class="lt-eyebrow mb-3">Réalisations &amp; Projets</span>
                     <h1 class="display-5 mb-2">Mes projets</h1>
-                    <p class="lt-muted mb-0">Découvre mes projets académiques et personnels en Front-end, Back-end et Programmation C / IA. Filtre par catégorie ou clique sur « Voir les détails ».</p>
+                    <p class="lt-muted mb-0">Découvre mes projets académiques et personnels en Front-end, Back-end, Programmation C / IA, Base de données SQL et Infrastructure système &amp; réseau. Filtre par catégorie ou clique sur « Voir les détails ».</p>
                 </div>
                 <div class="d-flex flex-wrap gap-2">
                     <a class="btn lt-btn-secondary" href="index.html">Revenir à l'accueil</a>
@@ -73,12 +73,16 @@
                 <input type="radio" name="proj-filter" id="pf-frontend" class="vh-input">
                 <input type="radio" name="proj-filter" id="pf-backend" class="vh-input">
                 <input type="radio" name="proj-filter" id="pf-ia" class="vh-input">
+                <input type="radio" name="proj-filter" id="pf-sql" class="vh-input">
+                <input type="radio" name="proj-filter" id="pf-sys" class="vh-input">
 
                 <div class="filter-bar d-flex flex-wrap gap-2 mb-4">
                     <label for="pf-all" class="filter-btn">Tous</label>
                     <label for="pf-frontend" class="filter-btn">Front-end</label>
                     <label for="pf-backend" class="filter-btn">Back-end</label>
                     <label for="pf-ia" class="filter-btn">IA &amp; C</label>
+                    <label for="pf-sql" class="filter-btn">SQL</label>
+                    <label for="pf-sys" class="filter-btn">Système &amp; Réseau</label>
                 </div>
 
                 <div class="row g-4 projects-grid">
@@ -143,6 +147,72 @@
                                 <div class="d-flex align-items-center justify-content-between pt-3 border-top border-2">
                                     <span class="small fw-semibold lt-muted">Bachelor IA</span>
                                     <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-toggle="modal" data-bs-target="#modal-projet-3">Voir les détails</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="sys">
+                        <article class="card lt-subcard h-100 overflow-hidden d-flex flex-column">
+                            <div class="lt-bandeau lt-bandeau-green d-flex justify-content-between align-items-center">
+                                <span class="lt-display fs-4">#04</span>
+                                <span class="lt-tag lt-tag-gold">Système &amp; Ops</span>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column gap-3">
+                                <h3 class="h3 mb-0">Projet 4 : Linux, Serveur &amp; Docker</h3>
+                                <p class="small lt-muted mb-0 flex-grow-1">Prise en main de l'environnement Linux, configuration d'un serveur web et déploiement d'applications dans des conteneurs Docker.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="lt-tag lt-tag-gold">Linux</span>
+                                    <span class="lt-tag">Serveur</span>
+                                    <span class="lt-tag lt-tag-orange">Docker</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-2">
+                                    <span class="small fw-semibold lt-muted">Infrastructure</span>
+                                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-toggle="modal" data-bs-target="#modal-projet-4">Voir les détails</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="sql">
+                        <article class="card lt-subcard h-100 overflow-hidden d-flex flex-column">
+                            <div class="lt-bandeau lt-bandeau-purple d-flex justify-content-between align-items-center">
+                                <span class="lt-display fs-4">#05</span>
+                                <span class="lt-tag lt-tag-gold">Données</span>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column gap-3">
+                                <h3 class="h3 mb-0">Projet 5 : Base de données SQL</h3>
+                                <p class="small lt-muted mb-0 flex-grow-1">Conception de schémas relationnels, création de tables et écriture de requêtes SQL pour gérer et interroger les données.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="lt-tag lt-tag-gold">SQL</span>
+                                    <span class="lt-tag">Modélisation</span>
+                                    <span class="lt-tag">Requêtes</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-2">
+                                    <span class="small fw-semibold lt-muted">Base de données</span>
+                                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-toggle="modal" data-bs-target="#modal-projet-5">Voir les détails</button>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4 project-item" data-category="sys">
+                        <article class="card lt-subcard h-100 overflow-hidden d-flex flex-column">
+                            <div class="lt-bandeau d-flex justify-content-between align-items-center">
+                                <span class="lt-display fs-4">#06</span>
+                                <span class="lt-tag lt-tag-orange">Réseau</span>
+                            </div>
+                            <div class="card-body p-4 d-flex flex-column gap-3">
+                                <h3 class="h3 mb-0">Projet 6 : Infrastructure réseau</h3>
+                                <p class="small lt-muted mb-0 flex-grow-1">Mise en place de topologies réseau, adressage IP, routage, DNS et sécurisation des échanges entre machines et serveurs.</p>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <span class="lt-tag lt-tag-gold">TCP/IP</span>
+                                    <span class="lt-tag">Routage</span>
+                                    <span class="lt-tag lt-tag-orange">DNS &amp; Réseau</span>
+                                </div>
+                                <div class="d-flex align-items-center justify-content-between pt-3 border-top border-2">
+                                    <span class="small fw-semibold lt-muted">Architecture Réseau</span>
+                                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-toggle="modal" data-bs-target="#modal-projet-6">Voir les détails</button>
                                 </div>
                             </div>
                         </article>
@@ -240,6 +310,102 @@
                         <li>Résolution de problèmes algorithmiques (boucles, fonctions, tris).</li>
                         <li>Manipulation de tableaux, pointeurs et structures de données en C.</li>
                         <li>Premières bases vers le traitement de données et l'IA.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer lt-modal-footer">
+                    <a class="btn lt-btn-primary lt-btn-sm" href="contact.html">Me poser une question</a>
+                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-projet-4" tabindex="-1" aria-labelledby="m4-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lt-modal-content">
+                <div class="modal-header lt-modal-header">
+                    <div>
+                        <span class="lt-tag lt-tag-orange mb-1">Système &amp; Ops</span>
+                        <h2 class="h3 modal-title mb-0" id="m4-title">Projet 4 : Linux, Serveur &amp; Docker</h2>
+                    </div>
+                    <button type="button" class="btn lt-close-btn" data-bs-dismiss="modal" aria-label="Fermer">X</button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="lt-muted">Mise en place d'un environnement serveur sous Linux avec conteneurisation Docker.</p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <span class="lt-tag lt-tag-gold">Linux</span>
+                        <span class="lt-tag">Serveur</span>
+                        <span class="lt-tag lt-tag-orange">Docker</span>
+                    </div>
+                    <h3 class="h5">Points clés</h3>
+                    <ul class="lt-muted mb-0">
+                        <li>Commandes système Linux, gestion des permissions et des processus.</li>
+                        <li>Configuration et hébergement sur serveur web.</li>
+                        <li>Création d'images et lancement de services isolés avec Docker.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer lt-modal-footer">
+                    <a class="btn lt-btn-primary lt-btn-sm" href="contact.html">Me poser une question</a>
+                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-projet-5" tabindex="-1" aria-labelledby="m5-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lt-modal-content">
+                <div class="modal-header lt-modal-header">
+                    <div>
+                        <span class="lt-tag lt-tag-orange mb-1">Données</span>
+                        <h2 class="h3 modal-title mb-0" id="m5-title">Projet 5 : Base de données SQL</h2>
+                    </div>
+                    <button type="button" class="btn lt-close-btn" data-bs-dismiss="modal" aria-label="Fermer">X</button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="lt-muted">Structuration et exploitation d'une base de données relationnelle en SQL.</p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <span class="lt-tag lt-tag-gold">SQL</span>
+                        <span class="lt-tag">Modélisation MCD/MLD</span>
+                        <span class="lt-tag">Jointures</span>
+                    </div>
+                    <h3 class="h5">Points clés</h3>
+                    <ul class="lt-muted mb-0">
+                        <li>Conception de tables avec clés primaires et clés étrangères.</li>
+                        <li>Écriture de requêtes SQL (SELECT, INSERT, UPDATE, JOIN, GROUP BY).</li>
+                        <li>Connexion entre logique serveur et stockage structuré.</li>
+                    </ul>
+                </div>
+                <div class="modal-footer lt-modal-footer">
+                    <a class="btn lt-btn-primary lt-btn-sm" href="contact.html">Me poser une question</a>
+                    <button type="button" class="btn lt-btn-secondary lt-btn-sm" data-bs-dismiss="modal">Fermer</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal" id="modal-projet-6" tabindex="-1" aria-labelledby="m6-title" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content lt-modal-content">
+                <div class="modal-header lt-modal-header">
+                    <div>
+                        <span class="lt-tag lt-tag-orange mb-1">Réseau</span>
+                        <h2 class="h3 modal-title mb-0" id="m6-title">Projet 6 : Infrastructure réseau</h2>
+                    </div>
+                    <button type="button" class="btn lt-close-btn" data-bs-dismiss="modal" aria-label="Fermer">X</button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="lt-muted">Conception et configuration d'une infrastructure réseau fiable pour relier postes et serveurs.</p>
+                    <div class="d-flex flex-wrap gap-2 mb-3">
+                        <span class="lt-tag lt-tag-gold">TCP/IP</span>
+                        <span class="lt-tag">Sous-réseaux</span>
+                        <span class="lt-tag lt-tag-orange">DNS &amp; Routage</span>
+                    </div>
+                    <h3 class="h5">Points clés</h3>
+                    <ul class="lt-muted mb-0">
+                        <li>Plan d'adressage IP et découpage en sous-réseaux.</li>
+                        <li>Configuration des passerelles, du routage et des services DNS/DHCP.</li>
+                        <li>Tests de connectivité et diagnostic réseau entre serveurs.</li>
                     </ul>
                 </div>
                 <div class="modal-footer lt-modal-footer">

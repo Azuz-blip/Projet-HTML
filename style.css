@@ -188,6 +188,16 @@ h1, h2, h3, h4, .lt-display {
     color: var(--lt-indigo);
 }
 
+.lt-bandeau-green {
+    background-color: var(--lt-green);
+    color: var(--lt-cream);
+}
+
+.lt-bandeau-purple {
+    background-color: var(--lt-purple);
+    color: var(--lt-cream);
+}
+
 /* ===== Badges & Tags ===== */
 .lt-eyebrow {
     display: inline-block;
@@ -376,24 +386,32 @@ h1, h2, h3, h4, .lt-display {
 #sf-all:checked ~ .filter-bar label[for="sf-all"],
 #sf-web:checked ~ .filter-bar label[for="sf-web"],
 #sf-ia:checked ~ .filter-bar label[for="sf-ia"],
+#sf-data:checked ~ .filter-bar label[for="sf-data"],
+#sf-sys:checked ~ .filter-bar label[for="sf-sys"],
 #sf-outils:checked ~ .filter-bar label[for="sf-outils"],
 #pf-all:checked ~ .filter-bar label[for="pf-all"],
 #pf-frontend:checked ~ .filter-bar label[for="pf-frontend"],
 #pf-backend:checked ~ .filter-bar label[for="pf-backend"],
-#pf-ia:checked ~ .filter-bar label[for="pf-ia"] {
+#pf-ia:checked ~ .filter-bar label[for="pf-ia"],
+#pf-sql:checked ~ .filter-bar label[for="pf-sql"],
+#pf-sys:checked ~ .filter-bar label[for="pf-sys"] {
     background-color: var(--lt-red);
     color: var(--lt-cream);
 }
 
 #sf-web:checked ~ .skills-grid .skill-item:not([data-category="web"]),
 #sf-ia:checked ~ .skills-grid .skill-item:not([data-category="ia"]),
+#sf-data:checked ~ .skills-grid .skill-item:not([data-category="data"]),
+#sf-sys:checked ~ .skills-grid .skill-item:not([data-category="sys"]),
 #sf-outils:checked ~ .skills-grid .skill-item:not([data-category="outils"]) {
     display: none;
 }
 
 #pf-frontend:checked ~ .projects-grid .project-item:not([data-category="frontend"]),
 #pf-backend:checked ~ .projects-grid .project-item:not([data-category="backend"]),
-#pf-ia:checked ~ .projects-grid .project-item:not([data-category="ia"]) {
+#pf-ia:checked ~ .projects-grid .project-item:not([data-category="ia"]),
+#pf-sql:checked ~ .projects-grid .project-item:not([data-category="sql"]),
+#pf-sys:checked ~ .projects-grid .project-item:not([data-category="sys"]) {
     display: none;
 }
 

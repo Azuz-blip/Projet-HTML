@@ -80,7 +80,7 @@
                         </div>
                         <div class="col-sm-4">
                             <div class="lt-stat-box">
-                                <div class="lt-stat-value">3+</div>
+                                <div class="lt-stat-value">6+</div>
                                 <div class="small fw-semibold lt-muted">Projets &amp; ateliers</div>
                             </div>
                         </div>
@@ -104,6 +104,11 @@
                         <span class="lt-tag lt-tag-gold">CSS3</span>
                         <span class="lt-tag">Bootstrap</span>
                         <span class="lt-tag">Programmation C</span>
+                        <span class="lt-tag">SQL</span>
+                        <span class="lt-tag">Linux</span>
+                        <span class="lt-tag">Serveur</span>
+                        <span class="lt-tag lt-tag-orange">Docker</span>
+                        <span class="lt-tag">Réseau</span>
                         <span class="lt-tag lt-tag-orange">IA &amp; Algo</span>
                     </div>
                 </div>
@@ -121,12 +126,16 @@
                 <input type="radio" name="skill-filter" id="sf-all" class="vh-input" checked>
                 <input type="radio" name="skill-filter" id="sf-web" class="vh-input">
                 <input type="radio" name="skill-filter" id="sf-ia" class="vh-input">
+                <input type="radio" name="skill-filter" id="sf-data" class="vh-input">
+                <input type="radio" name="skill-filter" id="sf-sys" class="vh-input">
                 <input type="radio" name="skill-filter" id="sf-outils" class="vh-input">
 
                 <div class="filter-bar d-flex flex-wrap gap-2 mb-4">
                     <label for="sf-all" class="filter-btn">Tout</label>
                     <label for="sf-web" class="filter-btn">Web</label>
                     <label for="sf-ia" class="filter-btn">IA &amp; Code</label>
+                    <label for="sf-data" class="filter-btn">SQL</label>
+                    <label for="sf-sys" class="filter-btn">Système &amp; Réseau</label>
                     <label for="sf-outils" class="filter-btn">Outils</label>
                 </div>
 
@@ -189,6 +198,90 @@
                                 </div>
                                 <div class="progress lt-progress" role="progressbar" aria-label="Progression Programmation C" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
                                     <div class="progress-bar lt-progress-bar" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="data">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">SQL</span>
+                                <span class="lt-tag lt-tag-gold">Données</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">Base de données SQL</h3>
+                                <p class="small lt-muted mb-0">Modélisation relationnelle, création de tables, jointures et requêtes SQL.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Progression</span><span>70%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Progression SQL" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="sys">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">$_</span>
+                                <span class="lt-tag lt-tag-gold">Système</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">Linux &amp; Serveur</h3>
+                                <p class="small lt-muted mb-0">Administration sous Linux en ligne de commande, gestion de serveur, droits et services réseau.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Progression</span><span>70%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Progression Linux et Serveur" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="sys">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">Doc</span>
+                                <span class="lt-tag lt-tag-orange">Conteneurs</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">Docker</h3>
+                                <p class="small lt-muted mb-0">Conteneurisation d'applications, création de Dockerfile, gestion de conteneurs et déploiement reproductible.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Progression</span><span>65%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Progression Docker" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 65%"></div>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-3 skill-item" data-category="sys">
+                        <article class="card lt-subcard h-100 p-3 d-flex flex-column gap-3">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <span class="lt-skill-icon">Net</span>
+                                <span class="lt-tag">Réseau</span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <h3 class="h4 mb-2">Infrastructure réseau</h3>
+                                <p class="small lt-muted mb-0">Adressage IP, sous-réseaux, protocoles TCP/IP, DNS, routage et architecture réseau.</p>
+                            </div>
+                            <div>
+                                <div class="d-flex justify-content-between small fw-bold mb-1">
+                                    <span>Progression</span><span>65%</span>
+                                </div>
+                                <div class="progress lt-progress" role="progressbar" aria-label="Progression Infrastructure réseau" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                                    <div class="progress-bar lt-progress-bar" style="width: 65%"></div>
                                 </div>
                             </div>
                         </article>
